@@ -5,11 +5,26 @@ a **prebuilt static bundle** that end users copy into their `httpfiles` folder �
 no build step, no changes to FPVTrackside. End-user instructions live in
 [`INSTALL.md`](./INSTALL.md).
 
+![Current race — the live pit screen](docs/current-race.png)
+
 - **Live pit screen** — current race with live positions, channel colours, lap
-  counts and a countdown clock, plus what's on deck.
+  counts and a countdown clock, plus what's on deck and the previous result.
 - **Lap splits** — per-lap times for the current race, updating as laps land.
 - **Standings** — championship points / lap counts by round.
 - **Records** — event best laps per pilot.
+- **Per-club branding** — set the club name, logo and colours in `club.json`.
+
+## Screenshots
+
+Running live at a Tiny Whoop Staffordshire event — branding set via `club.json`.
+
+**Standings** — points or lap counts by round, with brackets.
+
+![Standings](docs/standings.png)
+
+**Lap records** — each pilot's best holeshot, consecutive laps and race time.
+
+![Lap records](docs/lap-records.png)
 
 ## Download & install (no build needed)
 
