@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Race - FPVTrackside</title>
+    <script>
+      // FPVTrackside replaces "%eventDirectory%" with "events/<event-guid>" when
+      // it serves this file. If the token is still present (e.g. the Vite dev
+      // server or a static preview), it's left untouched and the app falls back
+      // to a ?eventDir= / ?api= override - see src/data/config.ts.
+      window.__FPV_EVENT_DIR__ = "%eventDirectory%";
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
